@@ -38,7 +38,7 @@ img{
 
 .B{
     width: 100%;
-    min-height: 100vh;
+    min-height: 100vh; 
     background-image: url(BACKRAWND.jpg);
     background-size: cover;
     display: flex;
